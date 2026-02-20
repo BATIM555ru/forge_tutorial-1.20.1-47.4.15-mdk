@@ -1,4 +1,4 @@
-package net.fallenorder.tutorialmod;
+package net.fallenorder.eschatomagicon;
 
 import com.mojang.logging.LogUtils;
 import net.minecraftforge.api.distmarker.Dist;
@@ -15,13 +15,13 @@ import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/mods.toml file
-@Mod(TutorialMod.MODID)
-public class TutorialMod
+@Mod(Eschatomagicon.MODID)
+public class Eschatomagicon
 {
-    public static final String MODID = "tutorialmod"; // only: lowercase , - _
+    public static final String MODID = "eschatomagicon"; // only: lowercase , - _
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    public TutorialMod(FMLJavaModLoadingContext context)
+    public Eschatomagicon(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
 
