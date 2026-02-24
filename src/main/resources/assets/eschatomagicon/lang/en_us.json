@@ -1,0 +1,24 @@
+{
+  "item.eschatomagicon.solid_aether": "Solid Aether",
+  "item.eschatomagicon.aether": "Aether",
+  "item.eschatomagicon.aether_ingot": "Aether Ingot",
+  "item.eschatomagicon.aether_waste_ingot": "Aether Waste Ingot",
+  "item.eschatomagicon.akanid_ingot": "Akanid Ingot",
+  "item.eschatomagicon.aonite_ingot": "Aonite Ingot",
+
+  "item.eschatomagicon.akanite_ingot": "Akanite Ingot",
+  "item.eschatomagicon.akanite_nugget": "Nugget of Akanite",
+  "item.eschatomagicon.raw_akanite": "Raw Akanite",
+  "block.eschatomagicon.akanite_block": "Block of Akanite",
+
+  "block.eschatomagicon.akanite_ore": "Akanite Ore",
+  "block.eschatomagicon.deepslate_akanite_ore": "Deepslate Akanite Ore",
+
+  "item.eschatomagicon.aomaru": "Aomaru Berry",
+  "block.eschatomagicon.aomaru_bush": "Aomaru Bush",
+
+  "creativetab.eschatomagicon_tab": "Eschatomagicon",
+
+  "item.eschatomagicon.ore_detector": "Ore Detector",
+  "block.eschatomagicon.sound_block": "Sound Block"
+}

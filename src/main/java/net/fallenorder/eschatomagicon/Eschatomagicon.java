@@ -1,6 +1,10 @@
 package net.fallenorder.eschatomagicon;
 
 import com.mojang.logging.LogUtils;
+import net.fallenorder.eschatomagicon.block.ModBlocks;
+import net.fallenorder.eschatomagicon.item.ModCreativeTabs;
+import net.fallenorder.eschatomagicon.item.ModItems;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -25,6 +29,12 @@ public class Eschatomagicon
     {
         IEventBus modEventBus = context.getModEventBus();
 
+        ModCreativeTabs.register(modEventBus);
+
+        ModItems.register(modEventBus);
+
+        ModBlocks.register(modEventBus);
+
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
@@ -46,7 +56,11 @@ public class Eschatomagicon
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-
+//        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS)
+//        {
+//            event.accept(ModItems.SOLID_AETHER);
+//            event.accept(ModItems.AETHER);
+//        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call

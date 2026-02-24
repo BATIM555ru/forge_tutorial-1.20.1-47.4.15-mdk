@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern":
+  [
+    "###",
+    "###",
+    "###"
+  ],
+  "key":
+  {
+    "#":
+    {
+      "item": "eschatomagicon:akanite_nugget"
+    }
+  },
+  "result":
+  {
+    "item": "eschatomagicon:akanite_ingot",
+    "count": 1
+  }
+}

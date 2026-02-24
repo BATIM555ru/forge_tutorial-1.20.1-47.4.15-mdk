@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "akanite",
+  "ingredient": {
+    "item": "eschatomagicon:raw_akanite"
+  },
+  "result": "eschatomagicon:akanite_ingot"
+}
